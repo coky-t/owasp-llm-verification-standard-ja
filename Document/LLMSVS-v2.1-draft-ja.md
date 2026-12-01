@@ -36,26 +36,26 @@ status: draft
 
 テスト前にレベルを選択します。レベル 1 の行を、不便であるという理由で、除外してはいけません。その機能が存在しない場合、行を適用不可とマークします。
 
-## Applicability and Not Applicable
+## 適用可否
 
-Tags used in this draft:
+本ドラフトで使用するタグ:
 
-| Tag | The system has this feature when |
+| タグ | システムがこの機能を持つ場合 |
 | --- | --- |
-| `api` | An application sends prompts to a model, hosted or local |
-| `self-host` | The organization runs inference or loads weight files |
-| `retrieval` | Documents or embeddings are added to the prompt |
-| `memory` | Conversation or long-term memory is stored across turns or sessions |
-| `training` | The organization trains or fine-tunes a model |
-| `online` | Production weights are updated from live user data |
-| `agent` | The model can call tools, plugins, or remote tool servers |
+| `api` | アプリケーションが、ホスト型またはローカルの、モデルにプロンプトを送信します |
+| `self-host` | 組織が推論を実行する、または重みファイルをロードします |
+| `retrieval` | ドキュメントやエンベディングがプロンプトに追加されます |
+| `memory` | 会話や長期記憶がターンやセッションをまたいで保存されます |
+| `training` | 組織がモデルを訓練またはファインチューンします |
+| `online` | 製品の重みが実際のユーザーデータから更新されます |
+| `agent` | モデルがツール、プラグイン、リモートツールサーバーを呼び出せます |
 
-Rules for the report:
+レポートに関するルール:
 
-1. If a tagged feature is absent, every requirement that applies only to that feature is **Not Applicable**. Record the reason in one line (“no tools are exposed”).
-2. A requirement can also be Not Applicable when its own precondition is false, even if the parent tag is in scope. Examples: 6.12 when no tool executes code; 6.15 when agents do not exchange messages; 5.20 when prompts never leave the organization’s trust boundary; 7.5 when no artifact can deserialize arbitrary code.
-3. A requirement the system must meet and does not meet is **Fail**. “We do not do retrieval, so 4.3 is not applicable” is valid. “We do retrieval, but 4.3 is hard” is a fail.
-4. **Pass** requires the evidence described under the chapter. A vendor questionnaire or a scanner report alone is not a pass. That rule is unchanged from 2.0.
+1. タグ付けされた機能が存在しない場合、その機能にのみ適用するすべての要件は **不適用 (Not Applicable)** になります。その理由を一行で記載します (「ツールが公開されていない」)。
+2. 親タグがスコープ内であっても、要件自体の事前条件を満たさない場合には、不適用 (Not Applicable) にできます。例: 6.12 ツールがコードを実行しない場合、6.15 エージェントがメッセージをやり取りしない場合、5.20 プロンプトが組織の信頼境界を越えることがない場合、7.5 アーティファクトが任意のコードをデシリアライズできない場合。
+3. システムが満たすべき要件が満たしていない場合には **不合格 (Fail)** になります。「検索することがないため、4.3 は不適用である」は有効です。「検索するが、4.3 は困難である」は不合格です。
+4. **合格 (Pass)** にはその章で規定されている証跡を要します。ベンダー質問票やスキャナレポート単体では合格とはなりません。このルールは 2.0 から変更されていません。
 
 ## Relationship to other OWASP documents
 
