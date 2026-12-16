@@ -57,11 +57,11 @@ status: draft
 3. システムが満たすべき要件が満たしていない場合には **不合格 (Fail)** になります。「検索することがないため、4.3 は不適用である」は有効です。「検索するが、4.3 は困難である」は不合格です。
 4. **合格 (Pass)** にはその章で規定されている証跡を要します。ベンダー質問票やスキャナレポート単体では合格とはなりません。このルールは 2.0 から変更されていません。
 
-## Relationship to other OWASP documents
+## 他の OWASP ドキュメントとの関係
 
-LLMSVS is the pass/fail catalog for controls that exist because the system uses a model. The OWASP Top 10 for LLM Applications and the OWASP Top 10 for Agentic Applications are awareness lists. Cheat sheets describe implementation techniques. The OWASP Application Security Verification Standard covers the rest of the application, including ordinary authentication, session management, and web-service security. A mapping from this draft to the 2026 lists is in [mappings/crosswalk.md](mappings/crosswalk.md). The ASVS citations below are the illustrative ones already published in LLMSVS 2.0; they are not a new clause-by-clause audit of ASVS 5.0.0.
+LLMSVS は、システムがモデルを使用することに起因するコントロールに対する合否のカタログです。OWASP Top 10 for LLM Applications と OWASP Top 10 for Agentic Applications は啓発のためのリストです。チートシートには実装技法を記しています。OWASP Application Security Verification Standard は、一般的な認証、セッション管理、ウェブサービスセキュリティなど、アプリケーションのその他の部分をカバーします。本ドラフトから 2026 リストへのマッピングについては [mappings/crosswalk.md](mappings/crosswalk.md) にあります。以下の ASVS 引用は LLMSVS 2.0 ですでに公開されている例示的なものであり、ASVS 5.0.0 の各項目を新たに監査するものではありません。
 
-Profiles for a chat assistant, a retrieval system, an agent, and a fine-tune pipeline are in [profiles/](profiles/). A sample assessment with pass, fail, and not applicable is in [examples/worked-assessment.md](examples/worked-assessment.md).
+チャットアシスタント、検索システム、エージェント、ファインチューン向けのプロファイルは [profiles/](profiles/) にあります。合格、不合格、不適用の評価サンプルは [examples/worked-assessment.md](examples/worked-assessment.md) にあります。
 
 ## Assessment
 
