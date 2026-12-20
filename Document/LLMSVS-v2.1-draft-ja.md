@@ -63,9 +63,9 @@ LLMSVS は、システムがモデルを使用することに起因するコン�
 
 チャットアシスタント、検索システム、エージェント、ファインチューン向けのプロファイルは [profiles/](profiles/) にあります。合格、不合格、不適用の評価サンプルは [examples/worked-assessment.md](examples/worked-assessment.md) にあります。
 
-## Assessment
+## 評価
 
-OWASP does not certify LLMSVS assessments. An open-book review is the expected method: access to architects, source, configuration, and one account per role that the level claims to cover. The report lists the chosen level, the features in scope, every requirement as pass, fail, or not applicable, and enough evidence for a second person to repeat the conclusion.
+OWASP は LLMSVS での評価を認定するものではありません。オープンブックレビューが期待されている手法であり、アーキテクト、ソース、設定へのアクセス、レベルでカバーすることを主張するロールごとに一つのアカウントを用意します。そのレポートには、選択したレベル、スコープとする機能、すべての要件の合格、不合格、不適用、他者がその結論を導き出すための十分な証跡をリストします。
 
 ***
 
